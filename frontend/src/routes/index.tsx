@@ -8,7 +8,7 @@ import {
   Stack,
   Image,
 } from '@chakra-ui/react'
-import Navbar from '../components/Navbar' // ✅ Adjust path as needed
+import Navbar from '../components/Navbar'
 
 export const Route = createFileRoute('/')({
   component: RouteComponent,
